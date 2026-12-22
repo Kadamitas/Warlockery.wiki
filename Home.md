@@ -1,3 +1,5 @@
+<img align="right" width="88" src="https://raw.githubusercontent.com/Kadamitas/Warlockery/main/docs/media/warlockery.png" alt="Warlockery icon">
+
 # Warlockery player wiki
 
 **2.0.0** · [Public releases](https://github.com/Kadamitas/Warlockery/releases) · [Report a bug](https://github.com/Kadamitas/Warlockery/issues)
