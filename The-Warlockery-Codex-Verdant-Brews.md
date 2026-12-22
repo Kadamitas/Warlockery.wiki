@@ -1,6 +1,6 @@
 [Wiki home](https://github.com/Kadamitas/Warlockery/wiki/Home) · [Books](https://github.com/Kadamitas/Warlockery/wiki/Library) · [A to Z](https://github.com/Kadamitas/Warlockery/wiki/Index) · [The Warlockery Codex](https://github.com/Kadamitas/Warlockery/wiki/The-Warlockery-Codex)
 
-**2.0.0 preview** · The Warlockery Codex
+**2.0.0** · The Warlockery Codex
 
 ## 12. Verdant Brews
 

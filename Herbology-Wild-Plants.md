@@ -1,6 +1,6 @@
 [Wiki home](https://github.com/Kadamitas/Warlockery/wiki/Home) · [Books](https://github.com/Kadamitas/Warlockery/wiki/Library) · [A to Z](https://github.com/Kadamitas/Warlockery/wiki/Index) · [Herbology](https://github.com/Kadamitas/Warlockery/wiki/Herbology)
 
-**2.0.0 preview** · Herbology
+**2.0.0** · Herbology
 
 ## 3. Wild Plants
 

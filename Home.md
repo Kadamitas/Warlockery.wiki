@@ -1,8 +1,6 @@
 # Warlockery player wiki
 
-**2.0.0 preview** · [Public releases](https://github.com/Kadamitas/Warlockery/releases) · [Report a bug](https://github.com/Kadamitas/Warlockery/issues)
-
-These guides cover the upcoming 2.0.0 update. Some recipes, locations and encounters differ in 1.5.x.
+**2.0.0** · [Public releases](https://github.com/Kadamitas/Warlockery/releases) · [Report a bug](https://github.com/Kadamitas/Warlockery/issues)
 
 Two poppies and a sheet of paper make your first guide. A garden supplies the power for your first spell. If you've already found silver underground, you can skip straight to [meeting your double](https://github.com/Kadamitas/Warlockery/wiki/World-of-Mirrors).
 

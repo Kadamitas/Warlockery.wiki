@@ -1,6 +1,6 @@
 [Wiki home](https://github.com/Kadamitas/Warlockery/wiki/Home) · [Books](https://github.com/Kadamitas/Warlockery/wiki/Library) · [A to Z](https://github.com/Kadamitas/Warlockery/wiki/Index) · [Book of Biomes](https://github.com/Kadamitas/Warlockery/wiki/Book-of-Biomes)
 
-**2.0.0 preview** · Book of Biomes
+**2.0.0** · Book of Biomes
 
 ## 7. Waters and Shores
 

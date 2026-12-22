@@ -1,6 +1,6 @@
 [Wiki home](https://github.com/Kadamitas/Warlockery/wiki/Home) · [Books](https://github.com/Kadamitas/Warlockery/wiki/Library) · [A to Z](https://github.com/Kadamitas/Warlockery/wiki/Index)
 
-**2.0.0 preview** · Distilling
+**2.0.0** · Distilling
 
 ## Chapters
 - [Start Here](https://github.com/Kadamitas/Warlockery/wiki/Distilling#start-here)

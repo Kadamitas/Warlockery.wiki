@@ -1,6 +1,6 @@
 [Wiki home](https://github.com/Kadamitas/Warlockery/wiki/Home) · [Books](https://github.com/Kadamitas/Warlockery/wiki/Library) · [A to Z](https://github.com/Kadamitas/Warlockery/wiki/Index) · [Distilling](https://github.com/Kadamitas/Warlockery/wiki/Distilling)
 
-**2.0.0 preview** · Distilling
+**2.0.0** · Distilling
 
 ## 5. Spinning and Silver
 

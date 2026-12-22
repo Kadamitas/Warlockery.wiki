@@ -1,6 +1,6 @@
 [Wiki home](https://github.com/Kadamitas/Warlockery/wiki/Home) · [Books](https://github.com/Kadamitas/Warlockery/wiki/Library) · [A to Z](https://github.com/Kadamitas/Warlockery/wiki/Index) · [Creatures and Companions](https://github.com/Kadamitas/Warlockery/wiki/Creatures-and-Companions)
 
-**2.0.0 preview** · Creatures and Companions
+**2.0.0** · Creatures and Companions
 
 ## 6. After Dark
 

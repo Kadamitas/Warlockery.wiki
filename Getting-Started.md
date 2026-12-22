@@ -1,6 +1,6 @@
 [Wiki home](https://github.com/Kadamitas/Warlockery/wiki/Home) · [Books](https://github.com/Kadamitas/Warlockery/wiki/Library) · [A to Z](https://github.com/Kadamitas/Warlockery/wiki/Index)
 
-**2.0.0 preview** · Getting Started
+**2.0.0** · Getting Started
 
 ## Chapters
 - [Start Here](https://github.com/Kadamitas/Warlockery/wiki/Getting-Started#start-here)

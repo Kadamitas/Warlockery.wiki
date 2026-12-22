@@ -1,6 +1,6 @@
 [Wiki home](https://github.com/Kadamitas/Warlockery/wiki/Home) · [Books](https://github.com/Kadamitas/Warlockery/wiki/Library) · [A to Z](https://github.com/Kadamitas/Warlockery/wiki/Index)
 
-**2.0.0 preview** · Torn Page
+**2.0.0** · Torn Page
 
 This book reveals pages that unlock as you progress through vampirism.
 

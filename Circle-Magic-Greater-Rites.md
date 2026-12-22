@@ -1,6 +1,6 @@
 [Wiki home](https://github.com/Kadamitas/Warlockery/wiki/Home) · [Books](https://github.com/Kadamitas/Warlockery/wiki/Library) · [A to Z](https://github.com/Kadamitas/Warlockery/wiki/Index) · [Circle Magic](https://github.com/Kadamitas/Warlockery/wiki/Circle-Magic)
 
-**2.0.0 preview** · Circle Magic
+**2.0.0** · Circle Magic
 
 ## 6. Greater Rites
 
